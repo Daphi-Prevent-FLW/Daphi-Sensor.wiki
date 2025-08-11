@@ -1,4 +1,4 @@
-## Coding Guidelines
+# Coding Guidelines
 To ensure the software is robust and well-suited for embedded/IoT applications, **please follow these guidelines for every contribution**:
 
 1. **Avoid** `virtual` classes. **Use composition over inheritance**
@@ -72,7 +72,7 @@ private:
 If anything is unclear or missing, let us know: daphi.dnw@gmail.com.
 
 
-## Coding Style Guide
+# Coding Style Guide
 This section focuses on code appearance rather than functionality, as consistent style improves readability and maintainability.
 
 Since we couldn't find the upstream project's (Smart Citizen Kit's) style guide, we've adopted the [C++ Style Guide for Arduino Projects](https://www.makerguides.com/c-style-guide-for-arduino-projects/) as it closely matches the existing conventions.
@@ -82,7 +82,7 @@ Since we couldn't find the upstream project's (Smart Citizen Kit's) style guide,
 - If conflicts arise between this style guide and the coding guidelines above, **follow the coding guidelines**.
 
 
-## Working on Issues
+# Working on Issues
 If you're picking up an issue to work on, please follow these steps:
 1. **Comment to Claim** - Let others know you're working on it by commenting: "I'd like to work on this."
 2. **Check for Details**  - Read the issue carefully. If anything is unclear, *ask questions before starting*.
@@ -92,5 +92,5 @@ If you're picking up an issue to work on, please follow these steps:
 6. **Be Respectful & Collaborative** - Engage constructively with feedback and be open to suggestions.
 
 
-## Getting more involved
+# Getting more involved
 If you want to get more invlolved, please contact us: daphi.dnw@gmail.com
