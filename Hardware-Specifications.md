@@ -1,8 +1,12 @@
-# Boards
+# MCU Board
 Each sensor uses exactly **one board**.
-- For early prototyping, development, and testing: [Arduino Uno (ATmega328)](https://docs.arduino.cc/hardware/uno-rev3)
-- Current MVP board: An Arduino Nano-compatible board (ATmega328). See details about [the purchased board](https://www.aliexpress.us/item/3256805181470394.html) and the [official Arduino Nano](https://docs.arduino.cc/hardware/nano/).
-  This board may be replaced with an ESP32 in future iterations — the documentation will be updated accordingly.
+- MCU: [ESP32 C3 Zero](https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf)
+
+# HX711 Load Cell Amplifier
+An Analog-to-Digital converter (24 Bit). For more details, see [HX711 chip data-sheet](https://www.aerial.net/shop/PDF/hx711_english.pdf)
+
+
+![](https://www.aerial.net/shop/imageslarge/IOT-HX711_dims.jpg)
 
 # Load cells
 There are 4 load cells in each sensor.
